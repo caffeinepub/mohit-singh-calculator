@@ -1,0 +1,99 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-build-a-single-page-calculator-app-branded-as-mohit-singh-calculator-including-a-prominent-title-header-with-that-exact-name",
+      "featureTitle": "Build a single-page calculator app branded as “Mohit Singh Calculator”, including a prominent title/header with that exact name.",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-core-calculator-functionality-in-the-ui-digit-entry-0-9-decimal-point-add-subtract-multiply-divide-operations-equals-clear-ac-and-backspace-delete",
+      "featureTitle": "Implement core calculator functionality in the UI: digit entry (0–9), decimal point, add/subtract/multiply/divide operations, equals, clear (AC), and backspace/delete.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/Calculator.tsx",
+        "frontend/src/hooks/useCalculator.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-keyboard-support-for-calculator-input-digits-operators-enter-for-equals-escape-for-clear-backspace-for-delete-and-ensure-button-focus-interaction-is-accessible",
+      "featureTitle": "Add keyboard support for calculator input (digits, operators, Enter for equals, Escape for clear, Backspace for delete) and ensure button focus/interaction is accessible.",
+      "files": [
+        "frontend/src/components/Calculator.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-apply-a-cohesive-visual-theme-colors-typography-spacing-component-styling-suitable-for-a-calculator-app-and-use-it-consistently-across-the-page",
+      "featureTitle": "Apply a cohesive visual theme (colors, typography, spacing, component styling) suitable for a calculator app and use it consistently across the page.",
+      "files": [
+        "frontend/src/components/Calculator.tsx",
+        "frontend/src/index.css"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-simple-branded-app-logo-image-and-render-it-in-the-ui-as-a-static-asset-under-frontend-public-assets-generated",
+      "featureTitle": "Add a simple branded app logo image and render it in the UI (as a static asset under frontend/public/assets/generated).",
+      "files": [
+        "frontend/src/App.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

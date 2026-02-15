@@ -1,0 +1,113 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Mohit Singh Calculator - Basic Calculator App (Frontend)",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a single-page calculator UI branded as “Mohit Singh Calculator” with a prominent header/title and responsive layout.",
+      "acceptanceCriteria": [
+        "App renders a clear header/title that reads exactly: “Mohit Singh Calculator”.",
+        "All user-facing text is in English.",
+        "The calculator is usable on both mobile and desktop viewport sizes."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "create",
+          "description": "Implement the single-page layout: header/title reading exactly “Mohit Singh Calculator”, logo placement near the header, and a centered calculator card/container that adapts well from mobile to desktop. Use Tailwind utility classes for responsive spacing and sizing. If using shadcn-ui components (e.g., Button/Card) for structure/styling consistency, verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Implement core calculator interactions: digits, decimal, operations (+, −, ×, ÷), equals, AC, and delete/backspace with correct evaluation and graceful error handling.",
+      "acceptanceCriteria": [
+        "Users can compute basic expressions using +, −, ×, ÷ with correct results (including chained operations).",
+        "AC resets the current input and any pending operation.",
+        "Delete/backspace removes the last entered character.",
+        "Decimal input is supported and prevents invalid numbers (e.g., multiple decimals in one number).",
+        "Division by zero is handled gracefully (e.g., shows an error state/message and allows recovery via AC)."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Calculator.tsx",
+          "operation": "create",
+          "description": "Create the calculator UI: display area, operator row(s), digit grid, and action buttons (AC, delete, equals). Wire button clicks to the calculation state, enforce valid decimal entry, support chained operations, and add a clear error state/message for division by zero with recovery via AC. If using shadcn-ui components (e.g., Button) for consistent interactive styling, verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/hooks/useCalculator.ts",
+          "operation": "create",
+          "description": "Implement calculator state management and pure input-handling helpers (digit/decimal/operator/equals/clear/delete). Encapsulate logic for chaining, decimal validation, and division-by-zero error state so UI remains simple and consistent across click and keyboard inputs."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Render the new Calculator component as the primary (and only) page content to ensure the app is single-page and the calculator is immediately usable on load. If using shadcn-ui layout primitives here, verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Add keyboard input support and accessibility-friendly focus/interaction for all calculator controls.",
+      "acceptanceCriteria": [
+        "Typing digits and operators updates the display the same as clicking buttons.",
+        "Enter triggers equals; Escape triggers clear; Backspace deletes one character.",
+        "Interactive elements are reachable via keyboard navigation and have visible focus styling."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Calculator.tsx",
+          "operation": "modify",
+          "description": "Add keyboard handling (e.g., window keydown listener scoped/cleaned up) to map digits, '.', '+', '-', '*', '/', Enter, Escape, and Backspace to the same handlers used by button clicks. Ensure buttons have appropriate accessible labels (where needed), are in a sensible tab order, and display a clear focus ring when keyboard navigating. If using shadcn-ui Button focus styles, verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "create",
+          "description": "Add Tailwind directives and minimal global styles to ensure accessible focus visibility (e.g., consistent focus ring via Tailwind utilities/classes used in components) and consistent typography defaults. Keep styles aligned with the calculator theme and avoid blue/purple-dominant styling."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Apply a cohesive, non-blue/purple-dominant visual theme with consistent typography, spacing, display readability, and aligned button grid.",
+      "acceptanceCriteria": [
+        "UI has a consistent, intentional theme (not default browser styling).",
+        "Layout presents a readable display area and a well-aligned button grid.",
+        "No blue/purple-dominant theme is used unless required by existing template styling."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define/adjust global theme tokens (background/foreground, surface/card, accent, destructive) and base typography so the calculator UI looks intentional and cohesive. Choose a neutral/gray base with a non-blue/purple accent (e.g., green/amber/teal) and ensure contrast is sufficient for the display and buttons."
+        },
+        {
+          "path": "frontend/src/components/Calculator.tsx",
+          "operation": "modify",
+          "description": "Apply consistent Tailwind styling for the calculator display (large, readable, right-aligned numbers), button grid alignment, spacing, hover/active states, and clear differentiation for operators/actions (AC, delete, equals). If using shadcn-ui Button variants to achieve consistent styling, verify the component's usage instructions before implementing."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Add and display the required generated logo as a static asset under frontend/public/assets/generated, shown near the header/title and responsive.",
+      "acceptanceCriteria": [
+        "A generated logo image exists at frontend/public/assets/generated and is referenced directly by the frontend (not served via backend).",
+        "Logo is visible in the UI near the header/title and scales appropriately on mobile and desktop."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/public/assets/generated/mohit-singh-calculator-logo.dim_512x512.png",
+          "operation": "create",
+          "description": "Add the generated static logo asset file at the exact required path so it can be referenced directly by the frontend build."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Render the logo image from frontend/public/assets/generated/mohit-singh-calculator-logo.dim_512x512.png near the header/title with responsive sizing and appropriate alt text in English. If using any shadcn-ui media/avatar/image wrapper patterns, verify the component's usage instructions before implementing."
+        }
+      ]
+    }
+  ]
+}

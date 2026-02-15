@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Create a calculator app branded as \"Mohit Singh Calculator\".",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Minimal flat calculator logo mark with the text “Mohit Singh” (mohit-singh-calculator-logo.dim_512x512.png)",
+  "existing_features": [
+    {
+      "id": "feature-build-a-single-page-calculator-app-branded-as-mohit-singh-calculator-including-a-prominent-title-header-with-that-exact-name",
+      "title": "Build a single-page calculator app branded as “Mohit Singh Calculator”, including a prominent title/header with that exact name.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-core-calculator-functionality-in-the-ui-digit-entry-0-9-decimal-point-add-subtract-multiply-divide-operations-equals-clear-ac-and-backspace-delete",
+      "title": "Implement core calculator functionality in the UI: digit entry (0–9), decimal point, add/subtract/multiply/divide operations, equals, clear (AC), and backspace/delete.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-keyboard-support-for-calculator-input-digits-operators-enter-for-equals-escape-for-clear-backspace-for-delete-and-ensure-button-focus-interaction-is-accessible",
+      "title": "Add keyboard support for calculator input (digits, operators, Enter for equals, Escape for clear, Backspace for delete) and ensure button focus/interaction is accessible.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-cohesive-visual-theme-colors-typography-spacing-component-styling-suitable-for-a-calculator-app-and-use-it-consistently-across-the-page",
+      "title": "Apply a cohesive visual theme (colors, typography, spacing, component styling) suitable for a calculator app and use it consistently across the page.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-simple-branded-app-logo-image-and-render-it-in-the-ui-as-a-static-asset-under-frontend-public-assets-generated",
+      "title": "Add a simple branded app logo image and render it in the UI (as a static asset under frontend/public/assets/generated).",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Build a calculator app (basic calculator) branded/named \"Mohit Singh Calculator\".",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Mohit Singh Calculator",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

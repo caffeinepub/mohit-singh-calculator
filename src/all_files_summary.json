@@ -1,0 +1,17 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no logic.",
+  "feature_evidence.json": "Feature-to-file mapping report listing implemented calculator features and related files.",
+  "frontend-file-summaries.txt": "Prewritten summaries describing purpose of each frontend file.",
+  "frontend/index.css": "Tailwind base styles and OKLCH theme variables for light and dark mode.",
+  "frontend/index.html": "Basic HTML wrapper loading the React app and setting page title.",
+  "frontend/src/App.tsx": "Main React layout with branded header, calculator component, and footer attribution.",
+  "frontend/src/components/Calculator.tsx": "Calculator UI with display, button grid, and full keyboard input handling.",
+  "frontend/src/hooks/useActor.ts": "React Query hook creating and refreshing a backend actor based on Internet Identity.",
+  "frontend/src/hooks/useCalculator.ts": "Stateful calculator logic handling digits, operators, errors, equals, clear, and delete.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Context provider and hooks for managing Internet Identity auth and login state.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for query hooks with no active logic.",
+  "frontend/src/index.css": "Defines Tailwind layers and extensive OKLCH color variables, plus base styles, dark mode colors, and calculator-specific typography.",
+  "frontend/src/main.tsx": "Bootstraps the React app with React Query and InternetIdentityProvider, rendering App with global styles.",
+  "frontend/tailwind.config.js": "Configures Tailwind with custom OKLCH theme variables, extended components, animations, and additional plugins.",
+  "project_state.json": "Stores project metadata, feature list, requirements, and image needs for the Mohit Singh Calculator app."
+}

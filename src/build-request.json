@@ -1,0 +1,125 @@
+{
+  "kind": "build_request",
+  "title": "Mohit Singh Calculator - Basic Calculator App",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Build a single-page calculator app branded as “Mohit Singh Calculator”, including a prominent title/header with that exact name.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make one calculater as mohit singh calculater app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "App renders a clear header/title that reads exactly: “Mohit Singh Calculator”.",
+        "All user-facing text is in English.",
+        "The calculator is usable on both mobile and desktop viewport sizes."
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement core calculator functionality in the UI: digit entry (0–9), decimal point, add/subtract/multiply/divide operations, equals, clear (AC), and backspace/delete.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make one calculater as mohit singh calculater app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can compute basic expressions using +, −, ×, ÷ with correct results (including chained operations).",
+        "AC resets the current input and any pending operation.",
+        "Delete/backspace removes the last entered character.",
+        "Decimal input is supported and prevents invalid numbers (e.g., multiple decimals in one number).",
+        "Division by zero is handled gracefully (e.g., shows an error state/message and allows recovery via AC)."
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Add keyboard support for calculator input (digits, operators, Enter for equals, Escape for clear, Backspace for delete) and ensure button focus/interaction is accessible.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make one calculater as mohit singh calculater app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Typing digits and operators updates the display the same as clicking buttons.",
+        "Enter triggers equals; Escape triggers clear; Backspace deletes one character.",
+        "Interactive elements are reachable via keyboard navigation and have visible focus styling."
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Apply a cohesive visual theme (colors, typography, spacing, component styling) suitable for a calculator app and use it consistently across the page.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make one calculater as mohit singh calculater app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "UI has a consistent, intentional theme (not default browser styling).",
+        "Layout presents a readable display area and a well-aligned button grid.",
+        "No blue/purple-dominant theme is used unless required by existing template styling."
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Add a simple branded app logo image and render it in the UI (as a static asset under frontend/public/assets/generated).",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1"
+        ],
+        "quotes": [
+          "Make one calculater as mohit singh calculater app"
+        ]
+      },
+      "acceptanceCriteria": [
+        "A generated logo image exists at frontend/public/assets/generated and is referenced directly by the frontend (not served via backend).",
+        "Logo is visible in the UI near the header/title and scales appropriately on mobile and desktop."
+      ]
+    }
+  ],
+  "constraints": [
+    "Use React + TypeScript with Tailwind CSS and the provided template structure.",
+    "Do not edit any files under frontend/src/components/ui or other paths marked immutable by the platform.",
+    "Do not add third-party authentication providers; Internet Identity only if authentication is ever needed (not required for this calculator).",
+    "Keep backend as a single Motoko actor if any backend changes are introduced (backend changes are not required for this calculator)."
+  ],
+  "nonGoals": [
+    "No payment, wallet, banking, or transaction simulation features.",
+    "No persistence or user accounts are required for the calculator (unless separately requested).",
+    "No external databases or third-party APIs."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Minimal flat calculator logo mark with the text “Mohit Singh” (mohit-singh-calculator-logo.dim_512x512.png)"
+    ],
+    "edits": []
+  },
+  "userProfileUpdate": {
+    "goalsToAdd": [],
+    "goalsToRemove": [],
+    "preferencesToAdd": [],
+    "preferencesToRemove": [],
+    "miscToAdd": [],
+    "miscToRemove": [],
+    "fieldsToSet": {},
+    "fieldsToDelete": []
+  }
+}

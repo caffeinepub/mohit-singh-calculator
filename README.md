@@ -1,2 +1,3 @@
-# mohit-singh-calculator
-Exported from Caffeine project: Mohit Singh Calculator
+## Mohit Singh Calculator
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`

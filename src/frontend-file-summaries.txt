@@ -1,0 +1,7 @@
+{
+  "frontend/src/index.css": "Global styles with warm amber/orange OKLCH color system for light and dark modes, custom calculator display typography using monospace fonts.",
+  "frontend/src/App.tsx": "Main app component rendering header with logo and \"Mohit Singh Calculator\" title, calculator component in centered main area, and footer with attribution.",
+  "frontend/src/components/Calculator.tsx": "Calculator UI component with display area, 4x5 button grid (digits, operators, AC, delete, equals), keyboard support, and accessible focus styling.",
+  "frontend/src/hooks/useCalculator.ts": "Calculator state management hook handling digit entry, decimal validation, operator chaining, equals computation, clear/delete actions, and division-by-zero error handling.",
+  "frontend/src/hooks/useQueries.ts": "Placeholder file for React Query hooks (not needed for client-side calculator)."
+}
